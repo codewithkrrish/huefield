@@ -1,4 +1,0 @@
-Pillow>=9
-
-[dev]
-pytest>=8
