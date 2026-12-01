@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "huefield"
+version = "1.0.0"
+description = "Wallpapers grown from a seed — a CLI that renders generative-art phone and desktop backgrounds to PNG."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "Krrish", email = "codewithkrrish7@gmail.com" }]
+keywords = ["wallpaper", "generative-art", "flow-field", "cli", "pillow", "backgrounds"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Graphics",
+    "Topic :: Utilities",
+]
+dependencies = ["Pillow>=9"]
+
+[project.scripts]
+huefield = "huefield.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.urls]
+Homepage = "https://github.com/codewithkrrish/huefield"
+Source = "https://github.com/codewithkrrish/huefield"
+
+[tool.setuptools.packages.find]
+where = ["src"]

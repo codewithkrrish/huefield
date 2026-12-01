@@ -1,0 +1,2 @@
+[console_scripts]
+huefield = huefield.cli:main
